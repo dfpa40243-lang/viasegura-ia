@@ -1,6 +1,0 @@
-perfil,n,pct_grave,pct_fatal,rasgos
-2,1599,0.79,0.0632,"clase_ATROPELLO (+86%), con_peaton (+85%), con_persona_mayor (+22%)"
-1,2672,0.614,0.0168,"con_moto (+58%), clase_CHOQUE (+28%)"
-4,1813,0.568,0.0265,"clase_CAIDA DE OCUPANTE (+34%), clase_AUTOLESION (+23%), clase_VOLCAMIENTO (+17%)"
-0,2423,0.463,0.014,"fin_de_semana (+72%), clase_CHOQUE (+28%), con_embriaguez (+2%)"
-3,3493,0.38,0.0063,clase_CHOQUE (+28%)
