@@ -3,8 +3,8 @@
 > Proyecto Integrador de Aula · **Inteligencia Artificial 1**
 > Autor: **Daniel Felipe Peralta Avellaneda** · Docente: **Amaury Giovanni Mendez Aguirre** · Universitaria de Colombia · Diciembre 2026
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://TU-APP.streamlit.app)
-**App web:** https://TU-APP.streamlit.app · **Video de sustentación:** _[enlace]_
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://viasegura-bogota.streamlit.app)
+**App web:** https://viasegura-bogota.streamlit.app · **Video de sustentación:** _(pendiente)_
 
 VíaSegura IA es una aplicación web que combina **aprendizaje supervisado**, **redes neuronales**,
 **aprendizaje no supervisado**, un pipeline **RAG** y un **agente autónomo con herramientas**. Su objetivo es
@@ -47,7 +47,7 @@ flowchart LR
       F --> H[Análisis de sesgo por subgrupo]
     end
     subgraph Agente["Agente autónomo (src/agente.py)"]
-      I[LLM Llama 3.3 en Groq<br/>function calling] --> T1[predecir_gravedad]
+      I[LLM GPT-OSS 120B en Groq<br/>function calling] --> T1[predecir_gravedad]
       I --> T2[consultar_estadisticas]
       I --> T3[puntos_criticos]
       I --> T4[buscar_normativa · RAG]
@@ -125,7 +125,7 @@ atropello, volcamiento, caída de ocupante, autolesión, otro), `latitud`/`longi
 - Para ampliar el corpus basta con copiar `.md`, `.txt` o `.pdf` en `data/docs/` (para PDF, instalar `pypdf`).
 
 ### 4.4 Agente autónomo
-LLM **Llama 3.3 70B** servido por **Groq** (gratuito) con *function calling* y 4 herramientas:
+LLM **GPT-OSS 120B** (modelo de pesos abiertos de OpenAI) servido por **Groq** (gratuito) con *function calling* y 4 herramientas:
 
 | Herramienta | Qué hace |
 |---|---|
