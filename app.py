@@ -58,7 +58,7 @@ with st.sidebar:
     clave = secreto("GROQ_API_KEY") or st.text_input(
         "Groq API key (opcional)", type="password",
         help="Gratis en console.groq.com. Sin clave, el agente funciona en modo local.")
-    modelo_llm = st.selectbox("Modelo LLM", ["llama-3.3-70b-versatile", "openai/gpt-oss-120b",
+    modelo_llm = st.selectbox("Modelo LLM", ["openai/gpt-oss-120b", "llama-3.3-70b-versatile",
                                              "llama-3.1-8b-instant"],
                               help="Si un modelo deja de estar disponible en Groq, el agente pasa a modo local.")
     st.divider()
