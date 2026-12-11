@@ -4,7 +4,7 @@
 > Autor: **Daniel Felipe Peralta Avellaneda** · Docente: **Amaury Giovanni Mendez Aguirre** · Universitaria de Colombia · Diciembre 2026
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://viasegura-bogota.streamlit.app)
-**App web:** https://viasegura-bogota.streamlit.app · **Video de sustentación:** [_(pendiente)](https://www.loom.com/share/712bd7ba092a42b283b30340995d4f0c)_
+**App web:** https://viasegura-bogota.streamlit.app · **Video de sustentación:** [_https://www.loom.com/share/712bd7ba092a42b283b30340995d4f0c]
 
 VíaSegura IA es una aplicación web que combina **aprendizaje supervisado**, **redes neuronales**,
 **aprendizaje no supervisado**, un pipeline **RAG** y un **agente autónomo con herramientas**. Su objetivo es
